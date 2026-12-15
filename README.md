@@ -1,99 +1,64 @@
-<h1 align="center" style="margin-bottom: 0; color: #58A6FF;">Oscar Antonio Ramos Carbajal</h1>
-<p align="center" style="margin-top: 0;">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=650&lines=Systems+and+Networks+Engineering+%E2%80%A2+UGB;Software+Architecture+%26+Database+Management;Hardware%2FIoT+%E2%80%A2+DevOps+%26+Linux+Homelab;Academic+Tutor+%E2%80%A2+Programming+%26+Logic" alt="Typing subtitle" />
-</p>
-
+<h1 align="center">Antonio | Antoniox36</h1>
 <p align="center">
-  <a href="mailto:oscarantoniox36@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Antoniox36" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Development;Data+Engineering+and+Databases;AI%2C+IoT+and+Linux;Academic+Tutoring" alt="Developer profile" />
 </p>
+<p align="center">English | <a href="README-ES.md">Español</a></p>
 
-<p align="center">
-  <i>Read this profile in:</i> <b>English</b> | <a href="README-ES.md">Español</a>
-</p>
+---
 
-<hr />
+## 👨‍💻 About me
 
-## 👨‍💻 About Me
+Systems and Networks Engineering student, academic tutor and software developer focused on building practical applications, relational databases and modular systems. My interests also include Linux infrastructure, data engineering, machine learning and hardware integration.
 
-I am a full-time scholarship student pursuing a degree in **Systems and Networks Computer Engineering** at Universidad Gerardo Barrios (UGB), maintaining an outstanding academic performance (GPA equivalent > 9.4). My focus is on **software architecture**, **multi-engine database administration**, **Linux infrastructure (DevOps)**, and the **integration of hardware and Artificial Intelligence**.
-
-Concurrently, I work as an **Academic Tutor and Instructor**, guiding first-year students in Programming Fundamentals (Python), Object-Oriented Programming (OOP), Systems Logic, Data Structures, and Discrete Mathematics.
-
-I hold a **Huawei Python & Data Science** certification (90/100), have completed continuous training in **Cloud Infrastructure and AI** (EEST School), and possess accreditations from **AWS Academy** (Cloud Foundations) and **Cisco Networking Academy** (IT Essentials). My future goal is to pursue a Master's and Ph.D. oriented towards Machine Learning and Artificial Intelligence for university teaching and research.
-
-<hr />
-
-## 🛠️ Tech Stack
-
-<div align="center">
-  <p><b>Languages & Backend</b></p>
-  <img src="https://skillicons.dev/icons?i=py,cs,java,cpp,kotlin,bash" />
-  <br /><br />
-  <p><b>Multi-engine Databases</b></p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,cassandra,redis" />
-  <br /><br />
-  <p><b>Infrastructure, DevOps & Environments</b></p>
-  <img src="https://skillicons.dev/icons?i=ubuntu,docker,linux,git,github,vscode,postman" />
-  <br /><br />
-  <p><b>Hardware, IoT & Simulation</b></p>
-  <img src="https://skillicons.dev/icons?i=arduino,c" />
-</div>
-
-<hr />
-
-## 🚀 Projects & Key Developments
+## 🚀 Featured projects
 
 <table>
-  <thead>
-    <tr>
-      <th align="center">Domain</th>
-      <th>Project / Description</th>
-      <th align="center">Repository / Link</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" valign="middle"><img src="https://cdn.simpleicons.org/python/3776AB" height="24" alt="Python" /><br>IoT &amp; Machine Learning</td>
-      <td valign="middle"><b>AireCentinela-AI:</b> Environmental monitoring system integrating hardware (Arduino Uno R3, BME280 & CCS811 sensors, OLED SSD1306), a desktop dashboard built with <code>PyQt6</code>, and an ML model (<code>IsolationForest</code>) for air quality anomaly detection.</td>
-      <td align="center" valign="middle">
-        <a href="https://github.com/Antoniox36/AireCentinela-AI"><code>AireCentinela-AI</code></a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="middle"><img src="https://cdn.simpleicons.org/sqlite/003B57" height="24" alt="SQLite" /><br>Desktop Architecture</td>
-      <td valign="middle"><b>Sistema Atenea:</b> Comprehensive academic tutoring management software. Developed using <code>PySide6</code>, with <code>SQLite</code> persistence, SHA-256 cryptographic security, and a data analytics module via <code>Matplotlib</code>.</td>
-      <td align="center" valign="middle">
-        <a href="https://github.com/Antoniox36/sistema_atenea"><code>sistema_atenea</code></a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="middle"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="24" alt="SQL Server" /><br>Multi-DB Systems</td>
-      <td valign="middle"><b>Distributed Transaction Engine:</b> Automation of complex relational transactions using unified scripts orchestrating cross-operations between <code>MySQL</code>, <code>SQL Server</code>, and <code>PostgreSQL</code>.</td>
-      <td align="center" valign="middle">
-        <code>Private / Lab</code>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="middle"><img src="https://cdn.simpleicons.org/ubuntu/E95420" height="24" alt="Ubuntu" /><br>DevOps &amp; Homelab</td>
-      <td valign="middle"><b>Autonomous Linux Server:</b> Personal infrastructure hosted on <code>Ubuntu Server 24.04 LTS</code> managed via SSH/PuTTY, running <code>Docker</code> containers (Nextcloud, AdGuard, Homepage) with secure remote access via VPN (<code>Tailscale</code>).</td>
-      <td align="center" valign="middle">
-        <code>Homelab</code>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="middle"><img src="https://cdn.simpleicons.org/arduino/00979D" height="24" alt="Arduino" /><br>Simulation &amp; Circuits</td>
-      <td valign="middle"><b>Logical Electronics:</b> Design, calculation, and validation of combinational and sequential systems (computing with 74HC73 Flip-Flops, logic circuits, and I2C sensors) simulated in Proteus and Tinkercad.</td>
-      <td align="center" valign="middle">
-        <code>Hardware Lab</code>
-      </td>
-    </tr>
-  </tbody>
+<tr><th>Project</th><th>Description</th><th>GitHub</th></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=flask" width="36" alt="flask" /><br><b>PREVEX</b></td><td>Occupational risk prevention system with personnel management, reporting and local Windows deployment.</td><td align="center"><a href="https://github.com/Antoniox36/PREVEX"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a></td></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="36" alt="mysql" /><br><b>Sistema Atenea</b></td><td>Tutoring management with Python, PySide6, MySQL and analytics.</td><td align="center"><a href="https://github.com/Antoniox36/sistema_atenea"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a></td></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=arduino" width="36" alt="arduino" /><br><b>AireCentinela AI</b></td><td>Environmental monitoring with Arduino, PyQt6 and Isolation Forest.</td><td align="center"><a href="https://github.com/Antoniox36/AireCentinela-AI"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a></td></tr>
 </table>
 
-<hr />
+## 🔬 Additional technical experience
 
-## 📊 GitHub Analytics & Trophies
+**Data engineering:** ETL, data warehousing, Pentaho and RapidMiner.
+
+**Infrastructure:** Ubuntu Server, Docker, SSH and Tailscale.
+
+**Databases and electronics:** multi-engine SQL labs and circuit simulation.
+
+---
+
+## 🛠️ Tech stack
+
+<div align="center">
+  <p><b>Languages & development</b></p>
+  <img src="https://skillicons.dev/icons?i=py,cs,java,cpp,kotlin,bash,flask,html,css,js" alt="Languages & development" />
+  <p><b>Databases</b></p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,cassandra,redis" alt="Databases" />
+  <p><b>Infrastructure & hardware</b></p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,postman,arduino,c,git,github,vscode,githubactions" alt="Infrastructure & hardware" />
+</div>
+
+**Additional tools:** PySide6, PyQt6, Matplotlib, SQL Server, Pentaho, RapidMiner, scikit-learn, Waitress and PyInstaller.
+
+## 🎓 Education & certifications
+
+- Academic tutoring: Python, OOP, systems logic, data structures and discrete mathematics.
+- Huawei — Python & Data Science (90/100).
+- AWS Academy — Cloud Foundations.
+- Cisco Networking Academy — IT Essentials.
+- EEST — Cloud infrastructure and AI training.
+- Research interests: machine learning, artificial intelligence and university teaching.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Pentaho-005CA9?style=flat-square" alt="Pentaho" />
+</p>
+
+## 📊 GitHub Analytics
 
 <p align="center">
   <picture>
@@ -105,24 +70,12 @@ I hold a **Huawei Python & Data Science** certification (90/100), have completed
     <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Antoniox36&theme=github" alt="Top Languages" />
   </picture>
 </p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Antoniox36&theme=github_dark">
     <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Antoniox36&theme=github" alt="Profile Details" />
   </picture>
 </p>
-
-<!-- GitHub Trophies -->
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img width="95%" src="https://github-profile-trophy.vercel.app/?username=Antoniox36&theme=radical&row=1&column=6&margin-h=15&margin-w=5&no-bg=true" alt="Trophies" />
-  </a>
-</div>
-
-<br>
-
-<!-- GitHub Snake Contribution Grid -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antoniox36/Antoniox36/main/assets/github-snake-dark.svg">
@@ -131,17 +84,8 @@ I hold a **Huawei Python & Data Science** certification (90/100), have completed
   </picture>
 </p>
 
-<hr />
+---
 
 <p align="center">
-  <i>"Imagination is more important than knowledge; knowledge is limited, whereas imagination embraces the entire world."</i> <br> — Albert Einstein
+  <img src="https://komarev.com/ghpvc/?username=Antoniox36&style=for-the-badge&color=58A6FF" alt="Profile views" />
 </p>
-
-<br>
-
-<!-- Visitor Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Antoniox36&style=for-the-badge&color=58A6FF" alt="Profile Views" />
-</p>
-
-<br>
