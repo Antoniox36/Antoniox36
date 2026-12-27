@@ -1,5 +1,7 @@
 [← Back to profile](../README.md) · [Español](dexnova-es.md)
 
+<img src="../assets/dexnova.png" width="72" alt="" />
+
 # DexNova
 
 An Android app built in Java with XML views. The catalog, favorites and team comparisons remain available offline.

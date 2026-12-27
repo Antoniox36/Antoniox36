@@ -1,5 +1,7 @@
 [← Volver al perfil](../README-ES.md) · [English](autoclip.md)
 
+<img src="../assets/autoclip.png" width="72" alt="" />
+
 # AutoClip Studio 1.4
 
 Editor local para Windows que reúne reproducción, subtítulos, doblaje y montaje en una ventana.

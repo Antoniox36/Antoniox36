@@ -1,5 +1,7 @@
 [← Volver al perfil](../README-ES.md) · [English](dexnova.md)
 
+<img src="../assets/dexnova.png" width="72" alt="" />
+
 # DexNova
 
 Aplicación Android desarrollada en Java con vistas XML. El objetivo es que el catálogo, los favoritos y la comparación de equipos sigan funcionando sin conexión.

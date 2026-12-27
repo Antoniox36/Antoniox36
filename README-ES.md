@@ -15,27 +15,27 @@ Estudio Ingeniería en Sistemas y Redes y doy tutorías de programación. Desarr
 <table>
 <tr><th>Proyecto</th><th>Qué resuelve</th><th>Explorar</th></tr>
 <tr>
-  <td align="center"><img src="assets/autoclip.svg" width="52" alt="" /><br><strong>AutoClip Studio</strong></td>
+  <td align="center"><img src="assets/autoclip.png" width="64" alt="" /><br><strong>AutoClip Studio</strong></td>
   <td>Convierte grabaciones largas en clips subtitulados. Permite ajustar el encuadre, mezclar voces y exportar por lotes.<br><sub>Python · PySide6 · FFmpeg</sub></td>
   <td align="center"><a href="projects/autoclip-es.md">Ver proyecto</a></td>
 </tr>
 <tr>
-  <td align="center"><img src="assets/prevex.svg" width="52" alt="" /><br><strong>PREVEX</strong></td>
+  <td align="center"><img src="assets/prevex.png" width="64" alt="" /><br><strong>PREVEX</strong></td>
   <td>Reúne incidentes, riesgos y medidas correctivas en una aplicación local que funciona sin internet.<br><sub>Flask · SQLite</sub></td>
   <td align="center"><a href="https://antoniox36.github.io/proyectos/prevex/">Simular una evaluación</a><br><a href="https://github.com/Antoniox36/PREVEX"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=flat-square&logo=github&logoColor=white" alt="Código de PREVEX" /></a></td>
 </tr>
 <tr>
-  <td align="center"><img src="assets/atenea.svg" width="52" alt="" /><br><strong>Sistema Atenea</strong></td>
+  <td align="center"><img src="assets/atenea.png" width="64" alt="" /><br><strong>Sistema Atenea</strong></td>
   <td>Permite a tutores y estudiantes organizar sesiones, compartir materiales y consultar la participación.<br><sub>PySide6 · MySQL</sub></td>
   <td align="center"><a href="https://antoniox36.github.io/proyectos/atenea/">Ver las pantallas</a><br><a href="https://github.com/Antoniox36/sistema_atenea"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código de Sistema Atenea" /></a></td>
 </tr>
 <tr>
-  <td align="center"><img src="assets/aire.svg" width="52" alt="" /><br><strong>AireCentinela AI</strong></td>
+  <td align="center"><img src="assets/aire.png" width="64" alt="" /><br><strong>AireCentinela AI</strong></td>
   <td>Registra lecturas de sensores y señala valores atípicos. La demo usa datos simulados.<br><sub>Arduino · scikit-learn</sub></td>
   <td align="center"><a href="https://antoniox36.github.io/proyectos/airecentinela/">Probar el monitor</a><br><a href="https://github.com/Antoniox36/AireCentinela-AI"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código de AireCentinela AI" /></a></td>
 </tr>
 <tr>
-  <td align="center"><img src="assets/dexnova.svg" width="52" alt="" /><br><strong>DexNova</strong></td>
+  <td align="center"><img src="assets/dexnova.png" width="64" alt="" /><br><strong>DexNova</strong></td>
   <td>Catálogo Android con búsqueda local, favoritos y comparación de equipos sin conexión.<br><sub>Java · Android · Room</sub></td>
   <td align="center"><a href="projects/dexnova-es.md">Ver proyecto</a></td>
 </tr>
