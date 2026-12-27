@@ -4,6 +4,8 @@
 
 # AutoClip Studio 1.4
 
+
+[**View source**](https://github.com/Antoniox36/AutoClip-Studio) · [Tests](https://github.com/Antoniox36/AutoClip-Studio/tree/main/tests) · [Dependencies](https://github.com/Antoniox36/AutoClip-Studio/blob/main/THIRD_PARTY.md)
 A local Windows editor that combines playback, captions, dubbing and multitrack editing in one window.
 
 ![Vertical preview with a multitrack timeline](../assets/editor.png)
@@ -18,4 +20,4 @@ For a ten-minute recording, setting a one-minute segment length prepares ten cli
 - **Languages** · Independent source and target settings support English-to-Spanish and Spanish-to-English workflows.
 - **Export** · FFmpeg mixes the tracks. Captions can be burned in or saved as SRT files.
 
-The screenshot shows the actual editor. This page does not distribute installers or models.
+Running the editor requires a private dependency bundle.

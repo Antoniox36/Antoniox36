@@ -15,9 +15,9 @@ I study systems and network engineering and tutor students in programming. I bui
 <table>
 <tr><th>Project</th><th>What it does</th><th>Explore</th></tr>
 <tr>
-  <td align="center"><img src="assets/autoclip.png" width="64" alt="" /><br><strong>AutoClip Studio</strong></td>
-  <td>Turns long recordings into captioned clips with framing controls, voice mixing and batch export.<br><sub>Python · PySide6 · FFmpeg</sub></td>
-  <td align="center"><a href="projects/autoclip.md">Case study</a></td>
+  <td align="center"><a href="https://github.com/Antoniox36/AutoClip-Studio"><img src="assets/autoclip.png" width="64" alt="" /></a><br><strong>AutoClip Studio</strong></td>
+  <td>Windows editor that turns long recordings into captioned clips. Supports dubbing between English and Spanish, multitrack editing and batch export.<br><sub>Python · PySide6 · FFmpeg</sub></td>
+  <td align="center"><a href="projects/autoclip.md">Case study</a><br><a href="https://github.com/Antoniox36/AutoClip-Studio"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source for AutoClip Studio" /></a></td>
 </tr>
 <tr>
   <td align="center"><img src="assets/prevex.png" width="64" alt="" /><br><strong>PREVEX</strong></td>

@@ -15,9 +15,9 @@ Estudio Ingeniería en Sistemas y Redes y doy tutorías de programación. Desarr
 <table>
 <tr><th>Proyecto</th><th>Qué resuelve</th><th>Explorar</th></tr>
 <tr>
-  <td align="center"><img src="assets/autoclip.png" width="64" alt="" /><br><strong>AutoClip Studio</strong></td>
-  <td>Convierte grabaciones largas en clips subtitulados. Permite ajustar el encuadre, mezclar voces y exportar por lotes.<br><sub>Python · PySide6 · FFmpeg</sub></td>
-  <td align="center"><a href="projects/autoclip-es.md">Ver proyecto</a></td>
+  <td align="center"><a href="https://github.com/Antoniox36/AutoClip-Studio"><img src="assets/autoclip.png" width="64" alt="" /></a><br><strong>AutoClip Studio</strong></td>
+  <td>Editor para Windows que convierte grabaciones largas en clips subtitulados. Integra doblaje entre inglés y español, montaje multipista y exportación por lotes.<br><sub>Python · PySide6 · FFmpeg</sub></td>
+  <td align="center"><a href="projects/autoclip-es.md">Ver proyecto</a><br><a href="https://github.com/Antoniox36/AutoClip-Studio"><img src="https://img.shields.io/badge/C%C3%B3digo-181717?style=flat-square&logo=github&logoColor=white" alt="Código de AutoClip Studio" /></a></td>
 </tr>
 <tr>
   <td align="center"><img src="assets/prevex.png" width="64" alt="" /><br><strong>PREVEX</strong></td>
